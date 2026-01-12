@@ -1,0 +1,72 @@
+import java.util.Scanner;
+public class tipcalculator {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		double finalamount = 0;
+		Scanner input = new Scanner(System.in);
+
+System.out.println("Enter currency type: [u]sd [j]pn");
+String userInput;
+userCtype= input.nextLine();
+double userCtype2;
+Systme.out.println("Currency selected: "userCtype")
+
+if("userCtype"=u){
+	System.out.println("Enter the full bill cost rounded to nearest dollar: ");
+		String userInput;
+		userInput = input.nextLine();
+		double userNumber;
+		System.out.println("Bill total = $"+userInput); //for debugging purposes
+		try {
+			userNumber = Double.parseDouble(userInput);
+		}catch(Exception e) {
+			System.out.println("Input was not a number, setting value to 33.5");
+			userNumber = 33.5;
+		}
+		
+		String userInput2;
+		System.out.println("Enter your tip percentage multiplied by 100 rounded to the nearest 100th (ex: 5% -> 5 inputted)");
+		userInput2 = input.nextLine();
+		double userNumber2;
+		System.out.println("Tip Percent = " + userInput2 + "%"); //for debugging purposes
+		try {
+			userNumber2 = Double.parseDouble(userInput2);
+		}catch(Exception e) {
+			System.out.println("Input was not a number, setting value to 20%");
+			userNumber2 = 20;
+		}
+		
+		System.out.println("Your tip is: $"+userNumber2/100*userNumber);
+		finalamount = (userNumber2/100*userNumber);
+		System.out.print("You'll need to put on the table: ");
+		int pennies = (int)Math.round(finalamount*100);
+		int dollars = pennies / 100;
+		pennies = pennies % 100;
+		int quarters = pennies / 25;
+		pennies = pennies % 25;
+		int dimes = pennies /10;
+		pennies = pennies % 10;
+		int nickles = pennies / 5;
+		pennies = pennies % 5;
+		
+		System.out.print(dollars+" dollars");
+		System.out.print(", ");
+		System.out.print(quarters+" quarters");
+		System.out.print(", ");
+		System.out.print(dimes+" dimes");
+		System.out.print(", ");
+		System.out.print(nickles+" nickles");
+		System.out.print(", and ");
+		System.out.print(pennies+" pennies");
+		//System.out.print(4.5%1);
+} else{
+if("userCtype"=j){
+	
+}
+}
+
+
+			}
+
+}
